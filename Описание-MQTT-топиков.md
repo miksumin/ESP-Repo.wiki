@@ -13,8 +13,8 @@
 * ESP-XXXXXX/Opentherm/ModLevel // уровень модуляции горелки котла (nXX)%
 * ESP-XXXXXX/Opentherm/CHmode // текущий режим CH котла (ON/OFF)
 * ESP-XXXXXX/Opentherm/DHWmode // текущий режим DHW котла (ON/OFF)
-* ESP-XXXXXX/Opentherm/CHset // текущая установка температуры CH котла (nXX)°C
-* ESP-XXXXXX/Opentherm/DHWset // текущая установка температуры DHW котла (nXX)°C
+* ESP-XXXXXX/Opentherm/CHTSet // текущая установка температуры CH котла (nXX)°C
+* ESP-XXXXXX/Opentherm/DHWTSet // текущая установка температуры DHW котла (nXX)°C
 
 ### Opentherm order topics
 * ESP-XXXXXX/Opentherm/SetCHmode // установка режима CH котла (0/1)
@@ -37,7 +37,7 @@
 ### Thermostat topics
 * ESP-XXXXXX/Thermostat/Mode // режим работы термостата (1/0)
 * ESP-XXXXXX/Thermostat/Status // статус термостата (ON/OFF)
-* ESP-XXXXXX/Thermostat/Tset // текущая установка температуры термостата (fXX.X)°C
+* ESP-XXXXXX/Thermostat/TSet // текущая установка температуры термостата (fXX.X)°C
 
 ### Thermostat order topics
 * ESP-XXXXXX/Thermostat/SetMode // установка режима работы термостата (0/1)

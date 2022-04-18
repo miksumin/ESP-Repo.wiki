@@ -38,6 +38,7 @@
 * ESP-XXXXXX/Thermostat/Mode // режим работы термостата (1/0)
 * ESP-XXXXXX/Thermostat/Status // статус термостата (ON/OFF)
 * ESP-XXXXXX/Thermostat/TSet // текущая установка температуры термостата (fXX.X)°C
+For multi-channel thermostat:
 * ESP-XXXXXX/Thermos/ThermoName/Mode // режим работы термостата (1/0)
 * ESP-XXXXXX/Thermos/ThermoName/Status // статус термостата (ON/OFF)
 * ESP-XXXXXX/Thermos/ThermoName/TSet // текущая установка температуры термостата (fXX.X)°C
@@ -45,5 +46,6 @@
 ### Thermostat order topics
 * ESP-XXXXXX/Thermostat/SetMode // установка режима работы термостата (0/1)
 * ESP-XXXXXX/Thermostat/SetTemp // установка температуры термостата (fXX.X)°C
+For multi-channel thermostat:
 * ESP-XXXXXX/Thermos/ThermoName/SetMode // установка режима работы термостата (0/1)
 * ESP-XXXXXX/Thermos/ThermoName/SetTemp // установка температуры термостата (fXX.X)°C

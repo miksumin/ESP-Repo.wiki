@@ -38,6 +38,9 @@
 * ESP-XXXXXX/Controls/NAME/State // Состояние контрола (0/1)
 * ESP-XXXXXX/Controls/NAME/Status // Статус контрола (ON/OFF)
 
+### Controls order topics
+* ESP-XXXXXX/Controls/NAME/SetValue // Установка состояние контрола (0/1)
+
 ### Thermostat topics
 * ESP-XXXXXX/Thermostat/Mode // режим работы термостата (1/0)
 * ESP-XXXXXX/Thermostat/Status // статус термостата (ON/OFF)

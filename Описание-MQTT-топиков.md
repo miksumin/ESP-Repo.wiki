@@ -28,11 +28,15 @@
 * ESP-XXXXXX/Opentherm/TempRet // температура обратки отопления (fXX.X)°C
 
 ### BLE sensor topics
-* ESP-XXXXXX/Sensors/NAME/Temp // температура комнатного BLE датчика (fXX.X)°C
-* ESP-XXXXXX/Sensors/NAME/Humi // влажность комнатного BLE датчика (nXX)%
-* ESP-XXXXXX/Sensors/NAME/Bat // заряд батареи комнатного BLE датчика (nXX)%
+* ESP-XXXXXX/Sensors/NAME/Temp // температура BLE датчика (fXX.X)°C
+* ESP-XXXXXX/Sensors/NAME/Humi // влажность BLE датчика (nXX)%
+* ESP-XXXXXX/Sensors/NAME/Bat // заряд батареи BLE датчика (nXX)%
 * ESP-XXXXXX/Sensors/NAME/RSSI // Уровень сигнала BLE датчика
 * ESP-XXXXXX/Sensors/NAME/Status // Статус BLE датчика
+
+### Controls topics
+* ESP-XXXXXX/Controls/NAME/State // Состояние контрола (0/1)
+* ESP-XXXXXX/Controls/NAME/Status // Статус контрола (ON/OFF)
 
 ### Thermostat topics
 * ESP-XXXXXX/Thermostat/Mode // режим работы термостата (1/0)

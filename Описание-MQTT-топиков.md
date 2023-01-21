@@ -5,14 +5,14 @@
 
 ### Opentherm topics requied
 * ESP-XXXXXX/Opentherm/Status // статус связи и статус котла (OnLine/OffLine/Fault)
-* ESP-XXXXXX/Opentherm/CHstatus // статус контура CH котла (ON/OFF)
-* ESP-XXXXXX/Opentherm/DHWstatus // статус контура DHW котла (ON/OFF)
+* ESP-XXXXXX/Opentherm/CHstatus // фактический статус контура CH котла (ON/OFF)
+* ESP-XXXXXX/Opentherm/DHWstatus // фактический статус контура DHW котла (ON/OFF)
 * ESP-XXXXXX/Opentherm/TBoiler // температура подачи CH котла (fXX.X)°C
 * ESP-XXXXXX/Opentherm/TWater // температура подачи DHW котла (fXX.X)°C
 * ESP-XXXXXX/Opentherm/Flame // статус горелки котла (ON/OFF)
 * ESP-XXXXXX/Opentherm/ModLevel // уровень модуляции горелки котла (nXX)%
-* ESP-XXXXXX/Opentherm/CHmode // текущий режим CH котла (ON/OFF)
-* ESP-XXXXXX/Opentherm/DHWmode // текущий режим DHW котла (ON/OFF)
+* ESP-XXXXXX/Opentherm/CHmode // текущий заданный режим CH котла (ON/OFF)
+* ESP-XXXXXX/Opentherm/DHWmode // текущий заданный режим DHW котла (ON/OFF)
 * ESP-XXXXXX/Opentherm/CHTSet // текущая установка температуры CH котла (nXX)°C
 * ESP-XXXXXX/Opentherm/DHWTSet // текущая установка температуры DHW котла (nXX)°C
 

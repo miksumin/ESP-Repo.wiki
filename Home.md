@@ -1,7 +1,7 @@
 
 ## Оглавление
 
-## Адаптер Opentherm - https://github.com/miksumin/ESP-Repo/wiki/Адаптер-Opentherm
+## [Адаптер Opentherm] (https://github.com/miksumin/ESP-Repo/wiki/Адаптер-Opentherm)
 
 ## Описание MQTT-топиков - https://github.com/miksumin/ESP-Repo/wiki/Описание-MQTT-топиков
 

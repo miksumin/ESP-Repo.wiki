@@ -54,8 +54,10 @@ For multi-channel thermostat:
 * ESP-XXXXXX/Thermos/Name/TSet // текущая установка температуры термостата (fXX.X)°C
 
 ### Thermostat order topics
-* ESP-XXXXXX/Thermostat/SetMode // установка режима работы термостата (0/1)
+* ESP-XXXXXX/Thermostat/SetMode // установка режима работы термостата ВКЛ/ВЫКЛ (0/1)
 * ESP-XXXXXX/Thermostat/SetTemp // установка температуры термостата (fXX.X)°C
+
+Внимание: При выключении режима Термостата прошивка выключает режим CH котла.
 
 For multi-channel thermostat:
 * ESP-XXXXXX/Thermos/Name/SetMode // установка режима работы термостата (0/1)

@@ -17,10 +17,11 @@
 * ESP-XXXXXX/Opentherm/DHWTSet // текущая установка температуры DHW котла (nXX)°C
 
 ### Opentherm order topics
-* ESP-XXXXXX/Opentherm/SetCHmode // установка режима CH котла (0/1)
-* ESP-XXXXXX/Opentherm/SetDHWmode // установка режима DHW котла (0/1)
+* ESP-XXXXXX/Opentherm/SetCHmode // установка режима CH котла ВКЛ/ВЫКЛ (0/1)
+* ESP-XXXXXX/Opentherm/SetDHWmode // установка режима DHW котла ВКЛ/ВЫКЛ (0/1)
 * ESP-XXXXXX/Opentherm/SetCHtemp // установка температуры CH котла (nXX)°C
 * ESP-XXXXXX/Opentherm/SetDHWtemp // установка температуры DHW котла (nXX)°C
+Внимание: При выключении режима CH котла прошивка выключает режим Термостата.
 
 ### Opentherm topics depends on Boiler model
 * ESP-XXXXXX/Opentherm/DHWFlowRate // скорость потока воды в DHW контуре котла (l/m)

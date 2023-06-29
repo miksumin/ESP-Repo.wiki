@@ -36,6 +36,8 @@
 * ESP-XXXXXX/Sensors/NAME/RSSI // Уровень сигнала BLE датчика
 * ESP-XXXXXX/Sensors/NAME/Status // Статус BLE датчика
 
+Примечание: Начиная с версии 2.1 данные с датчика публикуются в JSON-формате в топике "ESP-XXXXXX/Sensors/NAME"
+
 ### Controls topics
 * ESP-XXXXXX/Controls/NAME/State // Состояние контрола (0/1)
 * ESP-XXXXXX/Controls/NAME/Status // Статус контрола (ON/OFF)

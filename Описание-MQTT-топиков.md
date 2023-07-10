@@ -43,6 +43,8 @@
 * ESP-XXXXXX/Controls/NAME/State // Состояние контрола (0/1)
 * ESP-XXXXXX/Controls/NAME/Status // Статус контрола (ON/OFF)
 
+Примечание: Начиная с версии 2.1 данные контрола публикуются в JSON-формате в топике "ESP-XXXXXX/Controls/NAME"
+
 ### Controls order topics
 * ESP-XXXXXX/Controls/NAME/SetValue // Установка состояние контрола (0/1)
 

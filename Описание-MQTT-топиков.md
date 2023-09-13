@@ -27,8 +27,9 @@
 
 ### Opentherm topics depends on Boiler model
 * ESP-XXXXXX/Opentherm/DHWFlowRate // скорость потока воды в DHW контуре котла (l/m)
-* ESP-XXXXXX/Opentherm/FanSpeed // скорость вентилятора (rpm)
-* ESP-XXXXXX/Opentherm/TempRet // температура обратки отопления (fXX.X)°C
+* ESP-XXXXXX/Opentherm/FanSpeed // скорость вращения вентилятора (rpm)
+* ESP-XXXXXX/Opentherm/TempRet // температура обратной линии системы отопления (fXX.X)°C
+* ESP-XXXXXX/Opentherm/CHPress // давление теплоносителя в контуре отопления (fXX.X)Атм
 
 ### BLE sensor topics
 * ESP-XXXXXX/Sensors/NAME/Temp // температура BLE датчика (fXX.X)°C

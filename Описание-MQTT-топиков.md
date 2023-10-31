@@ -15,13 +15,14 @@
 * ESP-XXXXXX/Opentherm/DHWmode // текущий заданный режим DHW котла (ON/OFF)
 * ESP-XXXXXX/Opentherm/CHTSet // текущая установка температуры CH котла (nXX)°C
 * ESP-XXXXXX/Opentherm/DHWTSet // текущая установка температуры DHW котла (nXX)°C
+* ESP-XXXXXX/Opentherm/OTenable // текущее состояние управления котлом по шине Opentherm (ON/OFF)
 
 ### Opentherm order topics
 * ESP-XXXXXX/Opentherm/SetCHmode // установка режима CH котла ВКЛ/ВЫКЛ (0/1)
 * ESP-XXXXXX/Opentherm/SetDHWmode // установка режима DHW котла ВКЛ/ВЫКЛ (0/1)
 * ESP-XXXXXX/Opentherm/SetCHtemp // установка температуры CH котла (nXX)°C
 * ESP-XXXXXX/Opentherm/SetDHWtemp // установка температуры DHW котла (nXX)°C
-* ESP-XXXXXX/Opentherm/OTenable // включение/выключением управления котлом по Opentherm (0/1)
+* ESP-XXXXXX/Opentherm/SetOTenable // включение/выключением управления котлом по шине Opentherm (0/1)
 
 Внимание: При выключении режима CH котла прошивка выключает режим Термостата.
 

@@ -13,5 +13,7 @@
 
 ## [Управление работой котла](https://github.com/miksumin/ESP-Repo/wiki/Управление-работой-котла)
 
+## [Управляемые устройства](https://github.com/miksumin/ESP-Repo/wiki/Управляемые-устройства)
+
 ## [Установка и запуск прошивки](https://github.com/miksumin/ESP-Repo/wiki/Установка-и-запуск-прошивки)
 

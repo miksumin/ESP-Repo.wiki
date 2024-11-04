@@ -7,6 +7,8 @@
 
 ## [Параметры файла конфигурации](https://github.com/miksumin/ESP-Repo/wiki/Параметры-файла-конфигурации)
 
+## [Датчики и Счетчики](https://github.com/miksumin/ESP-Repo/wiki/Датчики-и-Счетчики)
+
 ## [Термостат и Термореле](https://github.com/miksumin/ESP-Repo/wiki/Термостат-и-Термореле)
 
 ## [Управление работой котла](https://github.com/miksumin/ESP-Repo/wiki/Управление-работой-котла)

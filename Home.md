@@ -17,6 +17,6 @@
 
 ## [Установка и запуск прошивки](https://github.com/miksumin/ESP-Repo/wiki/Установка-и-запуск-прошивки)
 
-## [Готовое устройство](https://github.com/miksumin/ESP-Repo/wiki/Готовое-устройство)
+## [Интеграция Home Assistant](https://github.com/miksumin/ESP-Repo/wiki/Интеграция-Home-Assistant)
 
-## [Интеграция Home Assistant] (https://github.com/miksumin/ESP-Repo/wiki/Интеграция-Home-Assistant)
+## [Готовое устройство](https://github.com/miksumin/ESP-Repo/wiki/Готовое-устройство)

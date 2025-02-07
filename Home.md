@@ -19,3 +19,4 @@
 
 ## [Готовое устройство](https://github.com/miksumin/ESP-Repo/wiki/Готовое-устройство)
 
+## [Интеграция Home Assistant] (https://github.com/miksumin/ESP-Repo/wiki/Интеграция-Home-Assistant)

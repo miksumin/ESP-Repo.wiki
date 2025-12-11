@@ -4,7 +4,7 @@
 * ESP-XXXXXX/System/wanip // IP адрес подключения к WiFi сети
 
 ### Opentherm topics requied
-* ESP-XXXXXX/Opentherm/Status // статус связи и статус котла (OnLine/OffLine/Fault)
+* ESP-XXXXXX/Opentherm/OTStatus // статус связи и статус котла (OnLine/OffLine/Fault)
 * ESP-XXXXXX/Opentherm/CHstatus // фактический статус контура CH котла (ON/OFF)
 * ESP-XXXXXX/Opentherm/DHWstatus // фактический статус контура DHW котла (ON/OFF)
 * ESP-XXXXXX/Opentherm/TBoiler // температура подачи CH котла (fXX.X)°C
@@ -16,6 +16,8 @@
 * ESP-XXXXXX/Opentherm/CHTSet // текущая установка температуры CH котла (nXX)°C
 * ESP-XXXXXX/Opentherm/DHWTSet // текущая установка температуры DHW котла (nXX)°C
 * ESP-XXXXXX/Opentherm/OTenable // текущее состояние управления котлом по шине Opentherm (ON/OFF)
+
+Добавлена публикация данных Opentherm в формате JSON в топиках /Opentherm/status, /Opentherm/sensors, /Opentherm/settings
 
 ### Opentherm order topics
 * ESP-XXXXXX/Opentherm/SetCHmode // установка режима CH котла ВКЛ/ВЫКЛ (0/1)
